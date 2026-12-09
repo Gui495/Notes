@@ -1,6 +1,6 @@
 ---
 title: Java
-updated: 2026-10-27
+updated: 2026-12-09
 tags:
   - moc
   - java
@@ -90,6 +90,7 @@ flowchart LR
 - [x] 9 篇素材已编译为 wiki（9 摘要 + 9 概念 + 1 实体）
 - [x] 5 处素材事实订正已写入页面（关系运算符表述、反射包名等）
 - [x] **2026-10-27 已补三页**（无 raw 素材，按 AGENTS.md §4.3 标 `provenance: external`、状态上限 `budding`）：[[继承与多态]]、[[异常处理]]、[[JVM内存与垃圾回收]]
+- [x] **2026-12-09**：后端技术栈独立为 [[后端]]；MyBatis、Spring Boot 按 [[raw/ALL]] 归后端，JavaWeb/JDBC 仍待补
 - [ ] **待你决定**：是否继续补「注解、Lambda/Stream、Maven/Gradle、网络编程与 JDBC」——同样无 raw 来源
 - [ ] 可选：把 [[位运算]] 拆出「Java 语境」段落，避免与微机原理语境混用
 

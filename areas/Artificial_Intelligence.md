@@ -1,6 +1,6 @@
 ---
 title: Artificial_Intelligence
-updated: 2026-10-27
+updated: 2026-12-09
 tags:
   - moc
   - ai
@@ -10,7 +10,7 @@ tags:
 
 > **人类入口页 / 学科 MOC**。本页由 agent 生成，正文你可自由改写。知识内容全部在 `wiki/`，此处只做导航与进度。
 
-**当前覆盖**：一门课（《人工智能导论》八章）+ 一门工具课（机器学习科学计算库），共 9 篇素材全部编译（9/9），产出 9 摘要 + 9 概念 + 4 实体。另有 2 页外部来源补课页（`provenance: external`，素材未展开）：[[K均值聚类]]、[[感受野与残差连接]]。
+**当前覆盖**：一门课（《人工智能导论》八章）+ 一门工具课（机器学习科学计算库），共 9 篇素材全部编译（9/9），产出 9 摘要 + 9 概念 + 4 实体。另有 4 页外部来源补课页（`provenance: external`，素材未展开）：[[K均值聚类]]、[[感受野与残差连接]]，以及 2026-12-09 按路线图补的 [[MLOps]]、[[RAG]]。
 
 ## 知识地图
 
@@ -57,6 +57,8 @@ flowchart LR
 | [[知识表示]] | concept | budding | 逻辑 / 图 / 规则三种形态 |
 | [[K均值聚类]] | concept | budding | Lloyd 两步 + k-means++；无 raw 素材（external） |
 | [[感受野与残差连接]] | concept | budding | RF 递推式、残差为何缓解深层优化瓶颈；external |
+| [[MLOps]] | concept | budding | 训练→打包→部署→监控的工程化；external |
+| [[RAG]] | concept | budding | 检索增强生成：索引→检索→增强→生成；external |
 | [[图灵]] | entity | budding | 图灵机与图灵测试的提出者 |
 | [[达特茅斯会议]] | entity | budding | 1956 年确立「人工智能」学科名 |
 | [[AlphaGo]] | entity | budding | 策略/价值网络 + MCTS |
@@ -93,16 +95,17 @@ flowchart LR
 - [x] 用联网核实了 3 处：AlexNet/人类基线、露西年代、2024 图灵测试复现实验
 - [ ] **待你决定**：是否补素材补上「专家系统架构分层 + MYCIN 等经典系统」「K-means 目标函数」「CNN 感受野/BN/残差」「反向传播完整推导」
 - [x] **已裁定（2026-10-27）**：把 30% 的口径写回两篇摘要页（[[2026-10-27-人工智能绪论]]、[[2026-10-27-机器学习科学计算库]]），三页统一为「图灵原话的预测阈值，非共识判据」
+- [x] **2026-12-09**：按 [[raw/ALL]] 路线图补 [[MLOps]]、[[RAG]] 两页（无 raw 素材，external，budding）；AI 技术栈的其余条目状态见 [[技术栈分类图谱]]
 
 ## 原始素材
 
 - [[raw/Artificial_Intelligence/Chapter_1_Introduction_to_Artificial_Intelligence]]
-- [[raw/Artificial_Intelligence/Chapter_2_Applications_of_Artificial_Intelligence]]
-- [[raw/Artificial_Intelligence/Chapter_3_Search_Solving_and_Logical_Reasoning]]
+- [[raw/Artificial_Intelligence/Chapter_2_Artificial_Intelligence_Applications]]
+- [[raw/Artificial_Intelligence/Chapter_3_Basic_Processes_and_Methods]]
 - [[raw/Artificial_Intelligence/Chapter_4_Machine_Learning]]
-- [[raw/Artificial_Intelligence/Chapter_5_Deep_Learning_and_Neural_Networks]]
+- [[raw/Artificial_Intelligence/Chapter_5_Deep_Learning]]
 - [[raw/Artificial_Intelligence/Chapter_6_Reinforcement_Learning]]
-- [[raw/Artificial_Intelligence/Chapter_7_Game_Theory_and_Security]]
+- [[raw/Artificial_Intelligence/Chapter_7_Strategic_Security]]
 - [[raw/Artificial_Intelligence/Chapter_8_Development_and_Challenges]]
 - [[raw/Artificial_Intelligence/Machine_Learning (Scientific_Computing_Library)]]
 

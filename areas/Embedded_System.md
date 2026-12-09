@@ -81,7 +81,7 @@ flowchart LR
 
 ## 原始素材
 
-- [[raw/Embedded_System/fpga/led_flash]]
+- [[led_flash]]
 
 ## 跨学科综述
 

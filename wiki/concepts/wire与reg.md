@@ -41,4 +41,4 @@ end
 - [[阻塞与非阻塞赋值]]（`reg` 在时序块里配 `<=`，在组合块里配 `=`）
 - [[2026-10-27-Verilog点灯入门]]
 
-来源：[[raw/Embedded_System/fpga/led_flash]]
+来源：[[led_flash]]

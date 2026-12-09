@@ -38,4 +38,4 @@ FPGA（Field-Programmable Gate Array，现场可编程门阵列）是通过下�
 - [[Verilog模块]]
 - [[2026-10-27-Verilog点灯入门]]
 
-来源：[[raw/Embedded_System/fpga/led_flash]]
+来源：[[led_flash]]

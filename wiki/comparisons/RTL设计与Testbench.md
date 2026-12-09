@@ -41,4 +41,4 @@ RTL 设计代码描述真实电路、可综合；Testbench 代码只给设计施
 - [[wire与reg]]
 - [[2026-10-27-Verilog点灯入门]]
 
-来源：[[raw/Embedded_System/fpga/led_flash]]
+来源：[[led_flash]]

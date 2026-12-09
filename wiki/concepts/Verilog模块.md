@@ -58,4 +58,4 @@ led_blink #(.CNT_MAX(25'd9)) u_led_blink (
 - [[时序约束]]（综合后时序是否收敛，决定代码能否真正跑到板子上）
 - [[2026-10-27-Verilog点灯入门]]
 
-来源：[[raw/Embedded_System/fpga/led_flash]]
+来源：[[led_flash]]

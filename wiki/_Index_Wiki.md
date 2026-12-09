@@ -15,19 +15,21 @@ tags:
 
 | 类型 | 数量 |
 |---|---|
-| `summaries/` | 36 |
-| `concepts/` | 64 |
+| `summaries/` | 37 |
+| `concepts/` | 75 |
 | `entities/` | 19 |
 | `comparisons/` | 5 |
-| `synthesis/` | 3 |
-| **内容页合计** | **127** |
+| `synthesis/` | 4 |
+| **内容页合计** | **140** |
 | `_Index_Wiki.md` | 1 |
 
-**编译覆盖**：`raw/` 现有 38 个文件 = 37 篇知识素材 + 1 个前端库（`axios.min.js`，非知识素材，排除）。37 篇素材对应 36 篇摘要（`CentOS-7-reg.repo.md` 并入 [[2026-10-27-CentOS7安装MySQL]]）。**未编译素材：0 篇。**
+**编译覆盖**：`raw/` 现有 42 个文件 = 41 篇知识素材 + 1 个前端库（`axios.min.js`，非知识素材，排除）。41 篇素材对应 37 篇摘要（`CentOS-7-reg.repo.md` 并入 [[2026-10-27-CentOS7安装MySQL]]；`raw/ALL.md` 本轮编译）。**已编译 38 篇；未编译 3 篇**：`raw/Embedded_System/SCM/`（2026-11-09 新增，本轮未处理，见 §6.2）。
 
 > **2026-10-27 大规模整合**：owner 删除根目录 `index.md` / `log.md` / `schema.md` / `_Index_All.md` 与 `raw/` 下 4 个 `_Index_*.md`；同时新增 29 篇素材（人工智能 9、Java 9、MySQL 5、大数据生态 5、FPGA 1）。 wiki 由 44 页扩至 113 页（+69）：摘要 +27、概念 +30、实体 +11、对比 +1。
 
 > **2026-10-27 第二轮（owner 指令 m00782）**：按 AGENTS.md 新增的 §4.3 补 12 个「无 raw 素材、依据外部资料编写」的概念页（`provenance: external`，status 上限 `budding`），并新增 3 篇 `synthesis/` 跨主题综合。wiki 由 113 页扩至 128 页（+15）：概念 +12、综合 +3。`raw/` 未增删，编译覆盖仍为 36/37。
+
+> **2026-12-09 第三轮（ALL.md 路线图）**：编译 `raw/ALL.md`，新增 1 摘要（[[2026-12-09-技术栈学习路线图]]）、1 综合（[[技术栈分类图谱]]）、11 概念页、3 个技术栈 MOC（[[前端]]、[[后端]]、[[编程语言]]）。wiki 内容页由 127 扩至 **140**（摘要 +1、概念 +11、综合 +1）。同轮发现 `raw/Embedded_System/SCM/` 3 篇未编译素材，已登记 §6.2，本轮未处理。
 
 ---
 
@@ -133,11 +135,19 @@ tags:
 
 实体：[[FPGA]]　对比：[[RTL设计与Testbench]]
 
+### 9. 技术栈路线图（1 篇素材，跨学科）
+
+| 素材摘要 | 产出 |
+|---|---|
+| [[2026-12-09-技术栈学习路线图]] | [[技术栈分类图谱]]、11 概念页、3 MOC |
+
+技术栈板块入口：[[前端]]、[[后端]]、[[编程语言]]。延伸页：[[前端工程化]]、[[渲染模式]]、[[微服务架构]]、[[消息队列]]、[[缓存]]、[[容器化与容器编排]]、[[MLOps]]、[[RAG]]、[[湖仓一体]]、[[流批一体]]、[[类型系统]]。
+
 ---
 
 ## 二、按类型浏览
 
-### summaries（36）
+### summaries（37）
 
 - [[2026-10-14-标准高斯积分]] ← [[raw/College_Math/标准高斯积分]]
 - [[2026-10-14-二维正态分布边缘密度]] ← [[raw/College_Math/二维正态分布边缘密度]]
@@ -149,12 +159,12 @@ tags:
 - [[2026-10-14-ArchLinux安装流程]] ← [[raw/Linux/ArchLinux Installation Guide]]
 - [[2026-10-14-ArchLinux安装问题排查]] ← [[raw/Linux/Installation_Problems]]
 - [[2026-10-27-人工智能绪论]] ← [[raw/Artificial_Intelligence/Chapter_1_Introduction_to_Artificial_Intelligence]]
-- [[2026-10-27-人工智能应用]] ← [[raw/Artificial_Intelligence/Chapter_2_Applications_of_Artificial_Intelligence]]
-- [[2026-10-27-搜索求解与逻辑推理]] ← [[raw/Artificial_Intelligence/Chapter_3_Search_Solving_and_Logical_Reasoning]]
+- [[2026-10-27-人工智能应用]] ← [[raw/Artificial_Intelligence/Chapter_2_Artificial_Intelligence_Applications]]
+- [[2026-10-27-搜索求解与逻辑推理]] ← [[raw/Artificial_Intelligence/Chapter_3_Basic_Processes_and_Methods]]
 - [[2026-10-27-机器学习]] ← [[raw/Artificial_Intelligence/Chapter_4_Machine_Learning]]
-- [[2026-10-27-深度学习与神经网络]] ← [[raw/Artificial_Intelligence/Chapter_5_Deep_Learning_and_Neural_Networks]]
+- [[2026-10-27-深度学习与神经网络]] ← [[raw/Artificial_Intelligence/Chapter_5_Deep_Learning]]
 - [[2026-10-27-强化学习与Q-Learning]] ← [[raw/Artificial_Intelligence/Chapter_6_Reinforcement_Learning]]
-- [[2026-10-27-博弈安全]] ← [[raw/Artificial_Intelligence/Chapter_7_Game_Theory_and_Security]]
+- [[2026-10-27-博弈安全]] ← [[raw/Artificial_Intelligence/Chapter_7_Strategic_Security]]
 - [[2026-10-27-大语言模型与低空经济]] ← [[raw/Artificial_Intelligence/Chapter_8_Development_and_Challenges]]
 - [[2026-10-27-机器学习科学计算库]] ← [[raw/Artificial_Intelligence/Machine_Learning (Scientific_Computing_Library)]]
 - [[2026-10-27-Java基础语法]] ← [[raw/Frontend_Backend/Java_Basics]]
@@ -174,9 +184,10 @@ tags:
 - [[2026-10-27-大数据安装]] ← [[raw/Frontend_Backend/大数据安装]]
 - [[2026-10-27-Hive]] ← [[raw/Frontend_Backend/Hive]]
 - [[2026-10-27-Apache Zeppelin]] ← [[raw/Frontend_Backend/Apache_Zeppelin]]
-- [[2026-10-27-Verilog点灯入门]] ← [[raw/Embedded_System/fpga/led_flash]]
+- [[2026-10-27-Verilog点灯入门]] ← [[led_flash]]
+- [[2026-12-09-技术栈学习路线图]] ← [[raw/ALL]]
 
-### concepts（64）
+### concepts（75）
 
 **数学（6）**：[[高斯积分]]、[[雅可比行列式]]、[[配方法]]、[[二维正态分布]]、[[一维正态分布]]、[[边缘概率密度]]
 
@@ -194,9 +205,11 @@ tags:
 
 **FPGA（5）**：[[Verilog模块]]、[[wire与reg]]、[[阻塞与非阻塞赋值]]、[[引脚约束与位流]]、[[时序约束]]
 
+**技术栈（11）**：[[前端工程化]]、[[渲染模式]]、[[类型系统]]、[[微服务架构]]、[[消息队列]]、[[缓存]]、[[容器化与容器编排]]、[[MLOps]]、[[RAG]]、[[湖仓一体]]、[[流批一体]]
+
 **运维（1）**：[[版本生命周期与EOL]]
 
-> **外部来源补课页（12，`provenance: external`）**：[[版本生命周期与EOL]]、[[继承与多态]]、[[异常处理]]、[[JVM内存与垃圾回收]]、[[事务隔离级别]]、[[B+树索引]]、[[binlog与增量恢复]]、[[Hadoop集群模式]]、[[Hive分区与分桶]]、[[K均值聚类]]、[[感受野与残差连接]]、[[时序约束]]。
+> **外部来源补课页（23，`provenance: external`）**：原有 12 页（[[版本生命周期与EOL]]、[[继承与多态]]、[[异常处理]]、[[JVM内存与垃圾回收]]、[[事务隔离级别]]、[[B+树索引]]、[[binlog与增量恢复]]、[[Hadoop集群模式]]、[[Hive分区与分桶]]、[[K均值聚类]]、[[感受野与残差连接]]、[[时序约束]]）+ 2026-12-09 新增 11 页（[[前端工程化]]、[[渲染模式]]、[[类型系统]]、[[微服务架构]]、[[消息队列]]、[[缓存]]、[[容器化与容器编排]]、[[MLOps]]、[[RAG]]、[[湖仓一体]]、[[流批一体]]）。
 > 依据 AGENTS.md §4.3 生成：status 上限 `budding`，页内含固定警示行与 `## 来源`（URL + 访问日期）。它们**不计入**「已编译素材」，`raw/` 覆盖数不受影响。
 
 ### entities（19）
@@ -216,15 +229,16 @@ tags:
 - [[GRUB与systemd-boot]] —— 安装方式、配置载体、Windows 探测、各自踩过的坑
 - [[RTL设计与Testbench]] —— 可综合与否、语法边界、运行环境、四条不可越界规则
 
-### synthesis（3，跨主题整合）
+### synthesis（4，跨主题整合）
 
 - [[概率与机器学习之间的一段路]] —— 高斯积分/正态/边缘化 ↔ 机器学习/神经网络，附四个接口与素材缺口
 - [[从裸机到Hive-Metastore]] —— CentOS 7 → JDK 17 → Hadoop → MySQL 8.0 → Hive → Zeppelin 的版本与依赖链
 - [[寄存器时钟与分频]] —— 微机原理的寄存器/标志/位运算 ↔ FPGA 的 reg/wire/always，含三个本质差别
+- [[技术栈分类图谱]] —— 5 域 28 子类 96 个条目/组，逐条映射库内状态与缺口（2026-12-09）
 
 ---
 
-## 三、素材错误与裁定登记（已裁定 28 条）
+## 三、素材错误与裁定登记（已裁定 29 条）
 
 裁定原则：`raw/` 永不改写；wiki 层同时记录「正确值 + 原文错值 + 判定证据」，状态标「已裁定」而**不删除痕迹**，以便日后回溯（AGENTS.md §4.2）。
 
@@ -276,6 +290,12 @@ tags:
 | 26 | 「2024-06 UCSD 实验 500 人 / GPT-4 54% / 人类 67%，已超 30% 标准」 | 方向属实（Jones & Bergen）：发表版 49.7% vs 66%，但论文明确 GPT-4 最佳提示词未显著优于随机（p=0.864），「已超过 30%」不成立 |
 | 28 | 图灵测试「30% 误判率」被素材写成通过标准（原待裁决 B） | 2026-10-27 owner 裁定：30% 是图灵 1950 年论文的预测性阈值，非共识判据；引用时写「图灵的原话阈值」→ [[图灵测试]] |
 
+### 3.5 技术栈路线图（1 条）
+
+| # | 原文错值 | 正确值 |
+|---|---|---|
+| 29 | 「Scala（按需）：Spark、Flink 的原生接口语言」 | Spark 成立（Scala 是默认 API）；**Flink 以 Java API 为主**，Scala API 在 1.17 弃用、2.0 移除（FLIP-265 / FLINK-29739）。「学 Flink 必须先学 Scala」不成立 → [[编程语言]]、[[2026-12-09-技术栈学习路线图]] |
+
 ---
 
 ## 四、未裁决冲突与待补
@@ -303,6 +323,7 @@ tags:
 
 - 低空经济「2030 年 2 万亿、2035 年超 5.1 万亿」无出处与口径；「通信行业碳排放占全球约 4%」常见口径为 ICT 全行业；Llama 2 只取 700 亿最大型号、DeepSeek 6710 亿未标型号。
 - dev.mysql.com 两个官方文档页编译时 `web_fetch` 返回 **HTTP 403**，未取得正文，页内已注明「仅作条目指向」。
+- 技术栈路线图把 Airflow/DolphinScheduler 与 Zeppelin 的「调度角色」并列：Zeppelin 的 cron 是 **notebook/段落级**，不是 DAG 工作流调度；两者不同层，2026-12-09 记为「层次限定」，不判错。
 
 ### 4.4 素材缺失（待 owner 决定是否补素材）
 
@@ -317,8 +338,9 @@ tags:
 
 ## 五、尚未覆盖 / 后续可做
 
-- `areas/` 已实现 8 个学科的 MOC（人类入口层）。
-- `synthesis/` 仍未启用：目前缺跨学科整合性论述。可考虑：把「码制 → 位运算 → 标志寄存器」串成一条数据流综述；或抽象出数学「换元求不变量」与微机「段址换算」的共同模式（后者需更多素材）。
+- `areas/` 已实现 **11 个入口**：8 个学科 MOC + 3 个技术栈板块 MOC（[[前端]]、[[后端]]、[[编程语言]]）。
+- `synthesis/` 已启用（现 4 篇，含 2026-12-09 的 [[技术栈分类图谱]]）；仍可补：把「码制 → 位运算 → 标志寄存器」串成一条数据流综述，或「换元求不变量」与「段址换算」的共同模式（后者需更多素材）。
+- 技术栈路线图（[[raw/ALL]]）带来 5 域 28 子类、96 个条目/组；缺口集中在**前端（零素材）、Spring 系（零素材）、Spark/Flink（零素材）、MLOps（零素材）**，完整状态见 [[技术栈分类图谱]]。
 - 跨学科真实交叉点已出现 3 处，可作为 `synthesis/` 的首批候选：① [[Linux中文显示与locale]] 与 MySQL 字符集都表现为「中文乱码」，但分属 locale/字体层与数据库字符集层；② [[位运算]] 的微机原理语境与 Java 位运算符语境；③ [[人工智能]] 的「判别/生成方法」（概率建模）与生成式 AI（产品形态）是同词不同层。
 - 根目录历史学科文件夹（`微机原理/` 等，见 `.obsidian/workspace.json` 记录）已不存在。
 - **自动蒸馏链路仍故障**，详见下节。
@@ -347,7 +369,7 @@ tags:
 
 **为什么第 1 步必须先行**：当前 12 条已 `attempts: 2` 并终止，不会无限重试；但只要上游 bug 在，复位后重跑必然同样失败。
 
-### 6.2 raw 编译台账（37 篇素材 → 36 篇摘要）
+### 6.2 raw 编译台账（41 篇素材 → 37 篇摘要；38 篇已编译，3 篇待编译）
 
 自动链路不可靠时，本表是「哪些已编译」的唯一权威来源。新增素材后请在此追加一行。
 
@@ -363,12 +385,12 @@ tags:
 | 8 | `raw/Linux/ArchLinux Installation Guide.md` | ✅ | [[2026-10-14-ArchLinux安装流程]] + 5 概念 + 6 实体 + 1 对比 |
 | 9 | `raw/Linux/Installation_Problems.md` | ✅ | [[2026-10-14-ArchLinux安装问题排查]] + 1 实体 |
 | 10 | `raw/Artificial_Intelligence/Chapter_1_Introduction_to_Artificial_Intelligence.md` | ✅ | [[2026-10-27-人工智能绪论]] + [[图灵]] + [[达特茅斯会议]] |
-| 11 | `raw/Artificial_Intelligence/Chapter_2_Applications_of_Artificial_Intelligence.md` | ✅ | [[2026-10-27-人工智能应用]] |
-| 12 | `raw/Artificial_Intelligence/Chapter_3_Search_Solving_and_Logical_Reasoning.md` | ✅ | [[2026-10-27-搜索求解与逻辑推理]] + [[专家系统]] + [[知识表示]] |
+| 11 | `raw/Artificial_Intelligence/Chapter_2_Artificial_Intelligence_Applications.md` | ✅ | [[2026-10-27-人工智能应用]] |
+| 12 | `raw/Artificial_Intelligence/Chapter_3_Basic_Processes_and_Methods.md` | ✅ | [[2026-10-27-搜索求解与逻辑推理]] + [[专家系统]] + [[知识表示]] |
 | 13 | `raw/Artificial_Intelligence/Chapter_4_Machine_Learning.md` | ✅ | [[2026-10-27-机器学习]] + [[机器学习]] |
-| 14 | `raw/Artificial_Intelligence/Chapter_5_Deep_Learning_and_Neural_Networks.md` | ✅ | [[2026-10-27-深度学习与神经网络]] + [[深度学习]] + [[神经网络]] + [[卷积神经网络]] |
+| 14 | `raw/Artificial_Intelligence/Chapter_5_Deep_Learning.md` | ✅ | [[2026-10-27-深度学习与神经网络]] + [[深度学习]] + [[神经网络]] + [[卷积神经网络]] |
 | 15 | `raw/Artificial_Intelligence/Chapter_6_Reinforcement_Learning.md` | ✅ | [[2026-10-27-强化学习与Q-Learning]] + [[强化学习]] |
-| 16 | `raw/Artificial_Intelligence/Chapter_7_Game_Theory_and_Security.md` | ✅ | [[2026-10-27-博弈安全]] |
+| 16 | `raw/Artificial_Intelligence/Chapter_7_Strategic_Security.md` | ✅ | [[2026-10-27-博弈安全]] |
 | 17 | `raw/Artificial_Intelligence/Chapter_8_Development_and_Challenges.md` | ✅ | [[2026-10-27-大语言模型与低空经济]] |
 | 18 | `raw/Artificial_Intelligence/Machine_Learning (Scientific_Computing_Library).md` | ✅ | [[2026-10-27-机器学习科学计算库]] |
 | 19 | `raw/Frontend_Backend/Java_Basics.md` | ✅ | [[2026-10-27-Java基础语法]] |
@@ -390,6 +412,10 @@ tags:
 | 35 | `raw/Frontend_Backend/Hive.md` | ✅ | [[2026-10-27-Hive]] + [[数据仓库]] + [[Hive]] |
 | 36 | `raw/Frontend_Backend/Apache_Zeppelin.md` | ✅ | [[2026-10-27-Apache Zeppelin]] + [[Apache Zeppelin]] |
 | 37 | `raw/Embedded_System/fpga/led_flash.md` | ✅ | [[2026-10-27-Verilog点灯入门]] + 4 概念 + [[FPGA]] + 1 对比 |
+| 38 | `raw/ALL.md` | ✅ 2026-12-09 | [[2026-12-09-技术栈学习路线图]] + [[技术栈分类图谱]] + 11 概念 + 3 MOC |
+| 39 | `raw/Embedded_System/SCM/HAL_or_StdPeriph.md` | ⏳ 待编译 | 2026-11-09 新增，本轮未处理 |
+| 40 | `raw/Embedded_System/SCM/STM32_ESP8266(Beginner).md` | ⏳ 待编译 | 同上 |
+| 41 | `raw/Embedded_System/SCM/STM32_ESP8266(Advanced).md` | ⏳ 待编译 | 同上 |
 | — | `raw/Frontend_Backend/axios.min.js` | ⏭ 排除 | 前端库源码，非知识素材 |
 
-**覆盖率：37 / 37 篇素材已编译（36 篇摘要，1 篇并入），0 篇待编译。**
+**覆盖率：38 / 41 篇素材已编译（37 篇摘要，1 篇并入），3 篇待编译（SCM，待 owner 决定是否补）。**
