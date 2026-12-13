@@ -1,18 +1,28 @@
 ---
 type: entity
-status: seedling
+status: budding
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-13
 sources:
   - raw/Embedded_System/fpga/led_flash.md
+  - raw/Embedded_System/Chips and Components.md
 tags:
   - fpga
   - embedded
 ---
 
-FPGA（Field-Programmable Gate Array，现场可编程门阵列）是通过下载位流改变内部互连与逻辑的可编程逻辑器件；本库的具体对象是盘古 100Pro+ 开发板。
+FPGA（Field-Programmable Gate Array，现场可编程门阵列）是通过下载位流改变内部互连与逻辑的可编程逻辑器件。本库目前涉及两块不同的板卡，工具链与扩展模块不能混用。
 
-## 板卡信息
+## 本库涉及的板卡
+
+| 板卡 | 芯片 | 工具链 | 说明 |
+|---|---|---|---|
+| 盘古 100Pro+（MES2L676-100HP） | — | PDS | 点灯入门素材使用的板卡，配 FMC 子卡/摄像头 |
+| [[AX301]] | Cyclone IV EP4CE6 | ALINX 套件（以厂商资料为准） | 元件素材中的入门板，配 AN108 AD/DA、AN430 LCD |
+
+> 两块板都叫「FPGA 开发板」，但芯片、约束文件、下载工具与扩展口不同；照抄另一块板的引脚约束会直接失败。
+
+## 板卡信息（盘古 100Pro+）
 
 | 项 | 内容 |
 |---|---|
@@ -37,5 +47,7 @@ FPGA（Field-Programmable Gate Array，现场可编程门阵列）是通过下�
 - [[RTL设计与Testbench]]
 - [[Verilog模块]]
 - [[2026-10-27-Verilog点灯入门]]
+- 另一块板：[[AX301]]；板卡与模块：[[FPGA开发板与扩展模块]]
+- 平台对比：[[FPGA与单板计算机]]
 
-来源：[[led_flash]]
+来源：[[led_flash]]、[[raw/Embedded_System/Chips and Components]]
